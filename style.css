@@ -1,0 +1,36 @@
+*{box-sizing:border-box}
+body{margin:0;background:#f2f5f8;color:#142c43;font:16px/1.45 system-ui,sans-serif}
+header{display:flex;gap:24px;align-items:center;background:#122c43;color:#d8e5ef;padding:14px max(4%,(100% - 1080px)/2)}
+header b{color:white;font-size:21px}
+i{background:#8ce5cf;color:#123840;padding:5px;border-radius:8px;font: bold 17px monospace}
+main{width:min(92%,1080px);margin:24px auto}
+h1{font-size:clamp(25px,4vw,36px);letter-spacing:-1px;margin:0}
+p{margin:4px 0 20px;color:#455971}
+section{background:white;border:1px solid #dbe3eb;border-radius:16px;padding:20px 24px;margin-bottom:16px}
+form,nav,.row{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+.row{justify-content:space-between}
+strong{font-size:19px}
+.row b,small{color:#51647a;font-size:14px}
+small{display:block;margin-top:9px}
+label{font-weight:650}
+input{flex:1;min-width:120px;padding:10px;border:1px solid #a7b9c8;border-radius:8px;font:18px monospace;letter-spacing:3px}
+button,a{font:600 15px system-ui;padding:11px 19px;background:white;border:1px solid #c8d4dd;color:inherit;border-radius:9px;text-decoration:none;cursor:pointer}
+form button,.primary{background:#087568;color:white;border-color:#087568}
+.dark{background:#142c43;color:white;border-color:#142c43}
+button:disabled{opacity:.52;cursor:default}
+a:hover,button:enabled:hover{box-shadow:0 0 0 3px #86cfc2}
+.tape{display:flex;justify-content:center;gap:6px;flex-wrap:wrap;margin:12px 0 18px}
+.tape div{text-align:center;min-width:48px;width:6%;color:#086b60;font-size:13px;font-weight:bold}
+.tape b{display:block;background:#f6f8fb;color:#142c43;border:1px solid #ced9e5;border-radius:8px;font:600 26px/50px monospace;margin:4px 0}
+.past b{background:#dff5ef}
+.head b{background:#087568;color:white;border-color:#087568}
+.info{background:#e9f7f3;color:#075e54;text-align:center;border-radius:9px;padding:10px}
+nav{justify-content:center;margin-top:16px}
+article{display:grid;grid-template-columns:1fr 1.1fr;gap:16px}
+svg{display:block;width:100%;height:245px;text-anchor:middle;font:600 15px system-ui}
+table{width:100%;border-collapse:collapse;margin-top:10px;text-align:center;font-size:15px}
+th,td{padding:7px 2px;border-bottom:1px solid #e7ecf0}
+th{color:#51647a;font-size:13px}
+.active{background:#fff0da;color:#983e09;font-weight:bold}
+[role=alert]{color:#982d14}
+@media(max-width:760px){article{display:block}section{padding:14px}header{font-size:13px}a,button{padding:10px}label{width:100%}table{font-size:13px}}
